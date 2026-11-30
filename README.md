@@ -67,6 +67,11 @@
 
 
   <blockquote>
+  <p>I completed surrounded Pin 4. It was really something to see let me tell you! ...</p>
+  - <a href="https://mastodon.social/@ryancheley/117705760196339581" target="_blank">2026-11-30</a>
+  </blockquote>
+
+  <blockquote>
   <p>Oh the Balkans! And a tricky Mediterranean Island to boot! ...</p>
   - <a href="https://mastodon.social/@ryancheley/117700038478697444" target="_blank">2026-11-29</a>
   </blockquote>
@@ -74,11 +79,6 @@
   <blockquote>
   <p>Yikes! ...</p>
   - <a href="https://mastodon.social/@ryancheley/117694632527225366" target="_blank">2026-11-28</a>
-  </blockquote>
-
-  <blockquote>
-  <p>🗺️ November 27, 2026<br />5/5 countries in 9/13 guesses<br />🟢🟡🟡🟢🟠<br /><a href="https://whereabouts.earth/daily/" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="">whereabouts.earth/daily/</span><span class="invisible"></span></a><br /><a class="mention hashtag" href="https://mastodon.social/tags/Whereabouts" rel="tag">#<span>Whereabouts</span></a></p>
-  - <a href="https://mastodon.social/@ryancheley/117689315007164933" target="_blank">2026-11-27</a>
   </blockquote>
 
 
