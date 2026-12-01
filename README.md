@@ -51,11 +51,12 @@
 
 <ul>
 
+  <li><a href="tag:ryancheley.com,2026-12-01:/2026/12/01/a-deep-rabbit-hole-home-assistant/" target="_blank"><h2 id="i-just-wanted-to-add-my-garage-door-opener-to-apples-home-app">I just wanted to add my garage door opener to Apple's Home App.<a class="headerlink" href="https://ryancheley.com/feeds/all.rss.xml#i-just-wanted-to-add-my-garage-door-opener-to-apples-home-app" title="Permanent link">¶</a></h2>
+<p>It really bothered me, for no real reason, that I couldn't. Maybe that's why it bothered me, because I couldn't.</p>
+<p>A couple of years ago I would have been able to. The makers of my garage door …</p></a> - 2026-12-01</li>
+
   <li><a href="tag:ryancheley.com,2026-11-16:/2026/11/16/opentofu-builds-the-house-ansible-furnishes-it/" target="_blank"><p>If <a href="https://opentofu.org/">OpenTofu</a> is the thing that builds your infrastructure, <a href="https://docs.ansible.com/">Ansible</a> is the thing that configures it. While there is some overlap between the two, you should have each set of code do its own thing.</p>
 <p>I think about OpenTofu as the construction team that builds the house, while Ansible is …</p></a> - 2026-11-16</li>
-
-  <li><a href="tag:ryancheley.com,2026-11-09:/2026/11/09/using-opentofu-to-manage-your-infrastructure-as-code/" target="_blank"><p>In the <a href="https://github.com/django-commons">Django Commons</a> organization we use <a href="https://opentofu.org/">OpenTofu</a> to manage our Infrastructure as Code (IaC).</p>
-<p>While we have done this since the very beginning (though we initially started with <a href="https://developer.hashicorp.com/terraform">Terraform</a> instead of OpenTofu), I was always a bit unsure as to what is actually happening. I decided the best way …</p></a> - 2026-11-09</li>
 
 </ul>
 
@@ -67,6 +68,11 @@
 
 
   <blockquote>
+  <p>First lemonade of the winter season! It’s a rosemary lemonade this round</p>
+  - <a href="https://mastodon.social/@ryancheley/117709075258755554" target="_blank">2026-12-01</a>
+  </blockquote>
+
+  <blockquote>
   <p>I completed surrounded Pin 4. It was really something to see let me tell you! ...</p>
   - <a href="https://mastodon.social/@ryancheley/117705760196339581" target="_blank">2026-11-30</a>
   </blockquote>
@@ -74,11 +80,6 @@
   <blockquote>
   <p>Oh the Balkans! And a tricky Mediterranean Island to boot! ...</p>
   - <a href="https://mastodon.social/@ryancheley/117700038478697444" target="_blank">2026-11-29</a>
-  </blockquote>
-
-  <blockquote>
-  <p>Yikes! ...</p>
-  - <a href="https://mastodon.social/@ryancheley/117694632527225366" target="_blank">2026-11-28</a>
   </blockquote>
 
 
