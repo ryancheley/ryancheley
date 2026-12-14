@@ -68,18 +68,18 @@
 
 
   <blockquote>
-  <p>First lemonade of the winter season! It’s a rosemary lemonade this round</p>
-  - <a href="https://mastodon.social/@ryancheley/117709075258755554" target="_blank">2026-12-01</a>
+  <p>Oof!! Pin 5 ...</p>
+  - <a href="https://mastodon.social/@ryancheley/117779652816017751" target="_blank">2026-12-13</a>
   </blockquote>
 
   <blockquote>
-  <p>I completed surrounded Pin 4. It was really something to see let me tell you! ...</p>
-  - <a href="https://mastodon.social/@ryancheley/117705760196339581" target="_blank">2026-11-30</a>
+  <p>Woah! Four countries in Africa …. and i got them all! ...</p>
+  - <a href="https://mastodon.social/@ryancheley/117773436500579835" target="_blank">2026-12-12</a>
   </blockquote>
 
   <blockquote>
-  <p>Oh the Balkans! And a tricky Mediterranean Island to boot! ...</p>
-  - <a href="https://mastodon.social/@ryancheley/117700038478697444" target="_blank">2026-11-29</a>
+  <p>🗺️ December 11, 2026<br />5/5 countries in 8/13 guesses<br />🟡🟢🟠🟢🟢<br /><a href="https://whereabouts.earth/daily/" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="">whereabouts.earth/daily/</span><span class="invisible"></span></a><br /><a class="mention hashtag" href="https://mastodon.social/tags/Whereabouts" rel="tag">#<span>Whereabouts</span></a></p>
+  - <a href="https://mastodon.social/@ryancheley/117770348733983101" target="_blank">2026-12-11</a>
   </blockquote>
 
 
