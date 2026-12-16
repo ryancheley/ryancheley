@@ -68,6 +68,11 @@
 
 
   <blockquote>
+  <p>Woah! a perfect score!  ...</p>
+  - <a href="https://mastodon.social/@ryancheley/117796615978973854" target="_blank">2026-12-16</a>
+  </blockquote>
+
+  <blockquote>
   <p><a class="mention hashtag" href="https://mastodon.social/tags/TIL" rel="tag">#<span>TIL</span></a> that GSoC can also mean Grand Slam of Curling. I’m not sure this will ever not be in my head going forward</p>
   - <a href="https://mastodon.social/@ryancheley/117792639234556538" target="_blank">2026-12-15</a>
   </blockquote>
@@ -75,11 +80,6 @@
   <blockquote>
   <p>One of the things the <a class="mention hashtag" href="https://mastodon.social/tags/CoachellaValleyFirebirds" rel="tag">#<span>CoachellaValleyFirebirds</span></a> does is have its players call a selection of its season ticket members and wish them a happy holiday. Today I got a call from Devin Kaplan (one of the Forwards) and it was 🤯. We only chatted for a few minutes but it was super cool. I’m pretty sure when I realized what was happening I said, “Holy shit! It’s Kapper!” He laughed and said, “It sure is.” Fun fact … I’m not currently a season ticket member (#FuckCancer) but I got the call anyway 😬</p>
   - <a href="https://mastodon.social/@ryancheley/117792318945537956" target="_blank">2026-12-15</a>
-  </blockquote>
-
-  <blockquote>
-  <p class="quote-inline">RE: <a href="https://mastodon.social/@djangonews/117791942685370767" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="ellipsis">mastodon.social/@djangonews/11</span><span class="invisible">7791942685370767</span></a></p><p>Less than 1 week to go. Don’t put it off! Take some time to read the candidate statements and vote. You’ll be glad you did 😃</p>
-  - <a href="https://mastodon.social/@ryancheley/117792026270178677" target="_blank">2026-12-15</a>
   </blockquote>
 
 
