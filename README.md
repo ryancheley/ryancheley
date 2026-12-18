@@ -68,18 +68,18 @@
 
 
   <blockquote>
-  <p>Woah! a perfect score!  ...</p>
-  - <a href="https://mastodon.social/@ryancheley/117796615978973854" target="_blank">2026-12-16</a>
+  <p>My ability to surround a Pin is unparalleled!  ...</p>
+  - <a href="https://mastodon.social/@ryancheley/117807673654062823" target="_blank">2026-12-18</a>
   </blockquote>
 
   <blockquote>
-  <p><a class="mention hashtag" href="https://mastodon.social/tags/TIL" rel="tag">#<span>TIL</span></a> that GSoC can also mean Grand Slam of Curling. I’m not sure this will ever not be in my head going forward</p>
-  - <a href="https://mastodon.social/@ryancheley/117792639234556538" target="_blank">2026-12-15</a>
+  <p>🗺️ December 17, 2026<br />5/5 countries in 5/13 guesses<br />🟢🟢🟢🟢🟢<br /><a href="https://whereabouts.earth/daily/" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="">whereabouts.earth/daily/</span><span class="invisible"></span></a><br /><a class="mention hashtag" href="https://mastodon.social/tags/Whereabouts" rel="tag">#<span>Whereabouts</span></a></p>
+  - <a href="https://mastodon.social/@ryancheley/117802110766076588" target="_blank">2026-12-17</a>
   </blockquote>
 
   <blockquote>
-  <p>One of the things the <a class="mention hashtag" href="https://mastodon.social/tags/CoachellaValleyFirebirds" rel="tag">#<span>CoachellaValleyFirebirds</span></a> does is have its players call a selection of its season ticket members and wish them a happy holiday. Today I got a call from Devin Kaplan (one of the Forwards) and it was 🤯. We only chatted for a few minutes but it was super cool. I’m pretty sure when I realized what was happening I said, “Holy shit! It’s Kapper!” He laughed and said, “It sure is.” Fun fact … I’m not currently a season ticket member (#FuckCancer) but I got the call anyway 😬</p>
-  - <a href="https://mastodon.social/@ryancheley/117792318945537956" target="_blank">2026-12-15</a>
+  <p>One of the weird benefits of taking chemo meds is the ability for me to finish a meal exactly 30 minutes before I take my pills because that’s what the directions say and I’m a rule follower. Also, I have to take them at exactly 7:30. Again, because I’m a fucking rule follower! ...</p>
+  - <a href="https://mastodon.social/@ryancheley/117799539069395641" target="_blank">2026-12-17</a>
   </blockquote>
 
 
