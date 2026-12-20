@@ -68,18 +68,18 @@
 
 
   <blockquote>
-  <p>My ability to surround a Pin is unparalleled!  ...</p>
-  - <a href="https://mastodon.social/@ryancheley/117807673654062823" target="_blank">2026-12-18</a>
+  <p>Nice way to start my Sunday ...</p>
+  - <a href="https://mastodon.social/@ryancheley/117819113509023115" target="_blank">2026-12-20</a>
   </blockquote>
 
   <blockquote>
-  <p>🗺️ December 17, 2026<br />5/5 countries in 5/13 guesses<br />🟢🟢🟢🟢🟢<br /><a href="https://whereabouts.earth/daily/" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="">whereabouts.earth/daily/</span><span class="invisible"></span></a><br /><a class="mention hashtag" href="https://mastodon.social/tags/Whereabouts" rel="tag">#<span>Whereabouts</span></a></p>
-  - <a href="https://mastodon.social/@ryancheley/117802110766076588" target="_blank">2026-12-17</a>
+  <p>🗺️ December 19, 2026<br />5/5 countries in 6/13 guesses<br />🟢🟢🟢🟢🟡<br /><a href="https://whereabouts.earth/daily/" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="">whereabouts.earth/daily/</span><span class="invisible"></span></a><br /><a class="mention hashtag" href="https://mastodon.social/tags/Whereabouts" rel="tag">#<span>Whereabouts</span></a></p>
+  - <a href="https://mastodon.social/@ryancheley/117815502527220746" target="_blank">2026-12-19</a>
   </blockquote>
 
   <blockquote>
-  <p>One of the weird benefits of taking chemo meds is the ability for me to finish a meal exactly 30 minutes before I take my pills because that’s what the directions say and I’m a rule follower. Also, I have to take them at exactly 7:30. Again, because I’m a fucking rule follower! ...</p>
-  - <a href="https://mastodon.social/@ryancheley/117799539069395641" target="_blank">2026-12-17</a>
+  <p>Kind of thinking putting Alabama at 13 was a mistake. This Texas vs Boise State game is a real yawner of a game <a class="mention hashtag" href="https://mastodon.social/tags/Sportsball" rel="tag">#<span>Sportsball</span></a></p>
+  - <a href="https://mastodon.social/@ryancheley/117815486962021582" target="_blank">2026-12-19</a>
   </blockquote>
 
 
