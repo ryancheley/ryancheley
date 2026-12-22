@@ -68,18 +68,18 @@
 
 
   <blockquote>
-  <p>Nice way to start my Sunday ...</p>
-  - <a href="https://mastodon.social/@ryancheley/117819113509023115" target="_blank">2026-12-20</a>
+  <p>🗺️ December 22, 2026<br />5/5 countries in 5/13 guesses<br />🟢🟢🟢🟢🟢<br /><a href="https://whereabouts.earth/daily/" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="">whereabouts.earth/daily/</span><span class="invisible"></span></a><br /><a class="mention hashtag" href="https://mastodon.social/tags/Whereabouts" rel="tag">#<span>Whereabouts</span></a></p>
+  - <a href="https://mastodon.social/@ryancheley/117830557550503812" target="_blank">2026-12-22</a>
   </blockquote>
 
   <blockquote>
-  <p>🗺️ December 19, 2026<br />5/5 countries in 6/13 guesses<br />🟢🟢🟢🟢🟡<br /><a href="https://whereabouts.earth/daily/" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="">whereabouts.earth/daily/</span><span class="invisible"></span></a><br /><a class="mention hashtag" href="https://mastodon.social/tags/Whereabouts" rel="tag">#<span>Whereabouts</span></a></p>
-  - <a href="https://mastodon.social/@ryancheley/117815502527220746" target="_blank">2026-12-19</a>
+  <p>My daughter has jury duty this week. She’s now working out ‘better’ systems to get people onto juries. I’m pretty sure I had this exact conversation with my parents like 30 years ago</p>
+  - <a href="https://mastodon.social/@ryancheley/117827384798303146" target="_blank">2026-12-22</a>
   </blockquote>
 
   <blockquote>
-  <p>Kind of thinking putting Alabama at 13 was a mistake. This Texas vs Boise State game is a real yawner of a game <a class="mention hashtag" href="https://mastodon.social/tags/Sportsball" rel="tag">#<span>Sportsball</span></a></p>
-  - <a href="https://mastodon.social/@ryancheley/117815486962021582" target="_blank">2026-12-19</a>
+  <p>Just got back from watching Dune Part 3 with my daughter. It was ‘meh’.</p>
+  - <a href="https://mastodon.social/@ryancheley/117826823575740687" target="_blank">2026-12-21</a>
   </blockquote>
 
 
