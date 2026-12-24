@@ -68,18 +68,18 @@
 
 
   <blockquote>
+  <p>Missed Pin 5 by 41km! So close ...</p>
+  - <a href="https://mastodon.social/@ryancheley/117841647932440219" target="_blank">2026-12-24</a>
+  </blockquote>
+
+  <blockquote>
+  <p>🗺️ December 23, 2026<br />5/5 countries in 6/13 guesses<br />🟢🟢🟢🟢🟡<br /><a href="https://whereabouts.earth/daily/" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="">whereabouts.earth/daily/</span><span class="invisible"></span></a><br /><a class="mention hashtag" href="https://mastodon.social/tags/Whereabouts" rel="tag">#<span>Whereabouts</span></a></p>
+  - <a href="https://mastodon.social/@ryancheley/117836583814293565" target="_blank">2026-12-23</a>
+  </blockquote>
+
+  <blockquote>
   <p>🗺️ December 22, 2026<br />5/5 countries in 5/13 guesses<br />🟢🟢🟢🟢🟢<br /><a href="https://whereabouts.earth/daily/" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="">whereabouts.earth/daily/</span><span class="invisible"></span></a><br /><a class="mention hashtag" href="https://mastodon.social/tags/Whereabouts" rel="tag">#<span>Whereabouts</span></a></p>
   - <a href="https://mastodon.social/@ryancheley/117830557550503812" target="_blank">2026-12-22</a>
-  </blockquote>
-
-  <blockquote>
-  <p>My daughter has jury duty this week. She’s now working out ‘better’ systems to get people onto juries. I’m pretty sure I had this exact conversation with my parents like 30 years ago</p>
-  - <a href="https://mastodon.social/@ryancheley/117827384798303146" target="_blank">2026-12-22</a>
-  </blockquote>
-
-  <blockquote>
-  <p>Just got back from watching Dune Part 3 with my daughter. It was ‘meh’.</p>
-  - <a href="https://mastodon.social/@ryancheley/117826823575740687" target="_blank">2026-12-21</a>
   </blockquote>
 
 
