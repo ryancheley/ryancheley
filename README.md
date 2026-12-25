@@ -68,18 +68,18 @@
 
 
   <blockquote>
+  <p>Gonna blame pin 2 on Chemo brain. It was one of those, how could I possibly have taken THAT many guesses ...</p>
+  - <a href="https://mastodon.social/@ryancheley/117847557795270492" target="_blank">2026-12-25</a>
+  </blockquote>
+
+  <blockquote>
+  <p class="quote-inline">RE: <a href="https://cloudisland.nz/@freakboy3742/117843828788469928" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="ellipsis">cloudisland.nz/@freakboy3742/1</span><span class="invisible">17843828788469928</span></a></p><p>One of my favorite annual traditions. <span class="h-card"><a class="u-url mention" href="https://cloudisland.nz/@freakboy3742">@<span>freakboy3742</span></a></span> putting together an awesome Lego set!</p>
+  - <a href="https://mastodon.social/@ryancheley/117844148424837371" target="_blank">2026-12-25</a>
+  </blockquote>
+
+  <blockquote>
   <p>Missed Pin 5 by 41km! So close ...</p>
   - <a href="https://mastodon.social/@ryancheley/117841647932440219" target="_blank">2026-12-24</a>
-  </blockquote>
-
-  <blockquote>
-  <p>🗺️ December 23, 2026<br />5/5 countries in 6/13 guesses<br />🟢🟢🟢🟢🟡<br /><a href="https://whereabouts.earth/daily/" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="">whereabouts.earth/daily/</span><span class="invisible"></span></a><br /><a class="mention hashtag" href="https://mastodon.social/tags/Whereabouts" rel="tag">#<span>Whereabouts</span></a></p>
-  - <a href="https://mastodon.social/@ryancheley/117836583814293565" target="_blank">2026-12-23</a>
-  </blockquote>
-
-  <blockquote>
-  <p>🗺️ December 22, 2026<br />5/5 countries in 5/13 guesses<br />🟢🟢🟢🟢🟢<br /><a href="https://whereabouts.earth/daily/" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="">whereabouts.earth/daily/</span><span class="invisible"></span></a><br /><a class="mention hashtag" href="https://mastodon.social/tags/Whereabouts" rel="tag">#<span>Whereabouts</span></a></p>
-  - <a href="https://mastodon.social/@ryancheley/117830557550503812" target="_blank">2026-12-22</a>
   </blockquote>
 
 
