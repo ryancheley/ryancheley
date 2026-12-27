@@ -68,6 +68,11 @@
 
 
   <blockquote>
+  <p>Himalayan shame! Also, Africa is still really hard for me ...</p>
+  - <a href="https://mastodon.social/@ryancheley/117853565288448818" target="_blank">2026-12-26</a>
+  </blockquote>
+
+  <blockquote>
   <p>Gonna blame pin 2 on Chemo brain. It was one of those, how could I possibly have taken THAT many guesses ...</p>
   - <a href="https://mastodon.social/@ryancheley/117847557795270492" target="_blank">2026-12-25</a>
   </blockquote>
@@ -75,11 +80,6 @@
   <blockquote>
   <p class="quote-inline">RE: <a href="https://cloudisland.nz/@freakboy3742/117843828788469928" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="ellipsis">cloudisland.nz/@freakboy3742/1</span><span class="invisible">17843828788469928</span></a></p><p>One of my favorite annual traditions. <span class="h-card"><a class="u-url mention" href="https://cloudisland.nz/@freakboy3742">@<span>freakboy3742</span></a></span> putting together an awesome Lego set!</p>
   - <a href="https://mastodon.social/@ryancheley/117844148424837371" target="_blank">2026-12-25</a>
-  </blockquote>
-
-  <blockquote>
-  <p>Missed Pin 5 by 41km! So close ...</p>
-  - <a href="https://mastodon.social/@ryancheley/117841647932440219" target="_blank">2026-12-24</a>
   </blockquote>
 
 
