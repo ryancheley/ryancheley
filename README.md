@@ -51,12 +51,12 @@
 
 <ul>
 
+  <li><a href="tag:ryancheley.com,2026-12-29:/2026/12/29/coolify-and-deployment-previews/" target="_blank"><p><a href="https://coolify.io/">Coolify</a> has something called <a href="https://coolify.io/docs/applications/deployments/preview-deployments">Preview Deployments</a>. They allow you to see the changes you've made for each PR opened on GitHub and other <a href="https://coolify.io/docs/applications/sources/overview">forges</a>.</p>
+<p>These can be very useful for solo developers and small teams to see how the changes they've made will impact the overall web application. These can …</p></a> - 2026-12-29</li>
+
   <li><a href="tag:ryancheley.com,2026-12-01:/2026/12/01/a-deep-rabbit-hole-home-assistant/" target="_blank"><h2 id="i-just-wanted-to-add-my-garage-door-opener-to-apples-home-app">I just wanted to add my garage door opener to Apple's Home App.<a class="headerlink" href="https://ryancheley.com/feeds/all.rss.xml#i-just-wanted-to-add-my-garage-door-opener-to-apples-home-app" title="Permanent link">¶</a></h2>
 <p>It really bothered me, for no real reason, that I couldn't. Maybe that's why it bothered me, because I couldn't.</p>
 <p>A couple of years ago I would have been able to. The makers of my garage door …</p></a> - 2026-12-01</li>
-
-  <li><a href="tag:ryancheley.com,2026-11-16:/2026/11/16/opentofu-builds-the-house-ansible-furnishes-it/" target="_blank"><p>If <a href="https://opentofu.org/">OpenTofu</a> is the thing that builds your infrastructure, <a href="https://docs.ansible.com/">Ansible</a> is the thing that configures it. While there is some overlap between the two, you should have each set of code do its own thing.</p>
-<p>I think about OpenTofu as the construction team that builds the house, while Ansible is …</p></a> - 2026-11-16</li>
 
 </ul>
 
@@ -68,18 +68,18 @@
 
 
   <blockquote>
-  <p>Himalayan shame! Also, Africa is still really hard for me ...</p>
-  - <a href="https://mastodon.social/@ryancheley/117853565288448818" target="_blank">2026-12-26</a>
+  <p>🗺️ December 29, 2026<br />5/5 countries in 7/13 guesses<br />🟢🟢🟢🟡🟡<br /><a href="https://whereabouts.earth/daily/" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="">whereabouts.earth/daily/</span><span class="invisible"></span></a><br /><a class="mention hashtag" href="https://mastodon.social/tags/Whereabouts" rel="tag">#<span>Whereabouts</span></a></p>
+  - <a href="https://mastodon.social/@ryancheley/117869785001310450" target="_blank">2026-12-29</a>
   </blockquote>
 
   <blockquote>
-  <p>Gonna blame pin 2 on Chemo brain. It was one of those, how could I possibly have taken THAT many guesses ...</p>
-  - <a href="https://mastodon.social/@ryancheley/117847557795270492" target="_blank">2026-12-25</a>
+  <p>It’s been a while, but I have a new post!  ...</p>
+  - <a href="https://mastodon.social/@ryancheley/117869758795377154" target="_blank">2026-12-29</a>
   </blockquote>
 
   <blockquote>
-  <p class="quote-inline">RE: <a href="https://cloudisland.nz/@freakboy3742/117843828788469928" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="ellipsis">cloudisland.nz/@freakboy3742/1</span><span class="invisible">17843828788469928</span></a></p><p>One of my favorite annual traditions. <span class="h-card"><a class="u-url mention" href="https://cloudisland.nz/@freakboy3742">@<span>freakboy3742</span></a></span> putting together an awesome Lego set!</p>
-  - <a href="https://mastodon.social/@ryancheley/117844148424837371" target="_blank">2026-12-25</a>
+  <p>I was able to get Africa on the first guess for each pin! However, Europe somehow eludes me. Oh the microstates! ...</p>
+  - <a href="https://mastodon.social/@ryancheley/117864411651891165" target="_blank">2026-12-28</a>
   </blockquote>
 
 
