@@ -68,6 +68,11 @@
 
 
   <blockquote>
+  <p>🗺️ December 30, 2026<br />5/5 countries in 7/13 guesses<br />🟢🟢🟡🟡🟢<br /><a href="https://whereabouts.earth/daily/" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="">whereabouts.earth/daily/</span><span class="invisible"></span></a><br /><a class="mention hashtag" href="https://mastodon.social/tags/Whereabouts" rel="tag">#<span>Whereabouts</span></a></p>
+  - <a href="https://mastodon.social/@ryancheley/117875645163313597" target="_blank">2026-12-30</a>
+  </blockquote>
+
+  <blockquote>
   <p>🗺️ December 29, 2026<br />5/5 countries in 7/13 guesses<br />🟢🟢🟢🟡🟡<br /><a href="https://whereabouts.earth/daily/" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="">whereabouts.earth/daily/</span><span class="invisible"></span></a><br /><a class="mention hashtag" href="https://mastodon.social/tags/Whereabouts" rel="tag">#<span>Whereabouts</span></a></p>
   - <a href="https://mastodon.social/@ryancheley/117869785001310450" target="_blank">2026-12-29</a>
   </blockquote>
@@ -75,11 +80,6 @@
   <blockquote>
   <p>It’s been a while, but I have a new post!  ...</p>
   - <a href="https://mastodon.social/@ryancheley/117869758795377154" target="_blank">2026-12-29</a>
-  </blockquote>
-
-  <blockquote>
-  <p>I was able to get Africa on the first guess for each pin! However, Europe somehow eludes me. Oh the microstates! ...</p>
-  - <a href="https://mastodon.social/@ryancheley/117864411651891165" target="_blank">2026-12-28</a>
   </blockquote>
 
 
