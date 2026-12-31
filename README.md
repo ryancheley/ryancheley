@@ -51,12 +51,12 @@
 
 <ul>
 
+  <li><a href="tag:ryancheley.com,2026-12-31:/2026/12/31/year-in-review-2026/" target="_blank"><p>To say it was a tough year is an understatement. Some of this was easy to write ... some of it hard. Some of what I wrote didn't make it into the final edit. Sometimes writing about a hard year is, well ... hard.</p>
+<h2 id="personal">Personal<a class="headerlink" href="https://ryancheley.com/feeds/all.rss.xml#personal" title="Permanent link">¶</a></h2>
+<p>At the end of 2025 in my …</p></a> - 2026-12-31</li>
+
   <li><a href="tag:ryancheley.com,2026-12-29:/2026/12/29/coolify-and-deployment-previews/" target="_blank"><p><a href="https://coolify.io/">Coolify</a> has something called <a href="https://coolify.io/docs/applications/deployments/preview-deployments">Preview Deployments</a>. They allow you to see the changes you've made for each PR opened on GitHub and other <a href="https://coolify.io/docs/applications/sources/overview">forges</a>.</p>
 <p>These can be very useful for solo developers and small teams to see how the changes they've made will impact the overall web application. These can …</p></a> - 2026-12-29</li>
-
-  <li><a href="tag:ryancheley.com,2026-12-01:/2026/12/01/a-deep-rabbit-hole-home-assistant/" target="_blank"><h2 id="i-just-wanted-to-add-my-garage-door-opener-to-apples-home-app">I just wanted to add my garage door opener to Apple's Home App.<a class="headerlink" href="https://ryancheley.com/feeds/all.rss.xml#i-just-wanted-to-add-my-garage-door-opener-to-apples-home-app" title="Permanent link">¶</a></h2>
-<p>It really bothered me, for no real reason, that I couldn't. Maybe that's why it bothered me, because I couldn't.</p>
-<p>A couple of years ago I would have been able to. The makers of my garage door …</p></a> - 2026-12-01</li>
 
 </ul>
 
@@ -68,6 +68,11 @@
 
 
   <blockquote>
+  <p>Just in the nick of time, I have my year in review! It’s really personal and talks a lot about my cancer diagnosis and how it impacted the year. Kind of hard to write, might be hard to read for some ...</p>
+  - <a href="https://mastodon.social/@ryancheley/117881118855970432" target="_blank">2026-12-31</a>
+  </blockquote>
+
+  <blockquote>
   <p>🗺️ December 30, 2026<br />5/5 countries in 7/13 guesses<br />🟢🟢🟡🟡🟢<br /><a href="https://whereabouts.earth/daily/" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="">whereabouts.earth/daily/</span><span class="invisible"></span></a><br /><a class="mention hashtag" href="https://mastodon.social/tags/Whereabouts" rel="tag">#<span>Whereabouts</span></a></p>
   - <a href="https://mastodon.social/@ryancheley/117875645163313597" target="_blank">2026-12-30</a>
   </blockquote>
@@ -75,11 +80,6 @@
   <blockquote>
   <p>🗺️ December 29, 2026<br />5/5 countries in 7/13 guesses<br />🟢🟢🟢🟡🟡<br /><a href="https://whereabouts.earth/daily/" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="">whereabouts.earth/daily/</span><span class="invisible"></span></a><br /><a class="mention hashtag" href="https://mastodon.social/tags/Whereabouts" rel="tag">#<span>Whereabouts</span></a></p>
   - <a href="https://mastodon.social/@ryancheley/117869785001310450" target="_blank">2026-12-29</a>
-  </blockquote>
-
-  <blockquote>
-  <p>It’s been a while, but I have a new post!  ...</p>
-  - <a href="https://mastodon.social/@ryancheley/117869758795377154" target="_blank">2026-12-29</a>
   </blockquote>
 
 
