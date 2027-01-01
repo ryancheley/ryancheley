@@ -32,6 +32,8 @@
 
 <ul>
 
+  <li><a href="https://github.com/ryancheley/til/blob/main/Django/sorting-nulls-in-a-django-model.md" target="_blank">Sorting NULLs in a Django Model</a> - 2027-01-01</li>
+
   <li><a href="https://github.com/ryancheley/til/blob/main/macos/generate-plists.md" target="_blank">Generate plists for macOS</a> - 2026-11-22</li>
 
   <li><a href="https://github.com/ryancheley/til/blob/main/github/adding-a-public-key-via-the-command-line.md" target="_blank">Adding a Public Key via the Command Line</a> - 2026-10-29</li>
@@ -39,8 +41,6 @@
   <li><a href="https://github.com/ryancheley/til/blob/main/just/parallel.md" target="_blank">Run dependencies in parallel</a> - 2026-10-29</li>
 
   <li><a href="https://github.com/ryancheley/til/blob/main/just/shell-expanded-strings.md" target="_blank">Shell-expanded strings</a> - 2026-10-29</li>
-
-  <li><a href="https://github.com/ryancheley/til/blob/main/just/default-list.md" target="_blank">default-list</a> - 2026-10-29</li>
 
 </ul>
 
@@ -68,6 +68,11 @@
 
 
   <blockquote>
+  <p>Way to end the year 🫠 ...</p>
+  - <a href="https://mastodon.social/@ryancheley/117882819142344308" target="_blank">2026-12-31</a>
+  </blockquote>
+
+  <blockquote>
   <p>Just in the nick of time, I have my year in review! It’s really personal and talks a lot about my cancer diagnosis and how it impacted the year. Kind of hard to write, might be hard to read for some ...</p>
   - <a href="https://mastodon.social/@ryancheley/117881118855970432" target="_blank">2026-12-31</a>
   </blockquote>
@@ -75,11 +80,6 @@
   <blockquote>
   <p>🗺️ December 30, 2026<br />5/5 countries in 7/13 guesses<br />🟢🟢🟡🟡🟢<br /><a href="https://whereabouts.earth/daily/" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="">whereabouts.earth/daily/</span><span class="invisible"></span></a><br /><a class="mention hashtag" href="https://mastodon.social/tags/Whereabouts" rel="tag">#<span>Whereabouts</span></a></p>
   - <a href="https://mastodon.social/@ryancheley/117875645163313597" target="_blank">2026-12-30</a>
-  </blockquote>
-
-  <blockquote>
-  <p>🗺️ December 29, 2026<br />5/5 countries in 7/13 guesses<br />🟢🟢🟢🟡🟡<br /><a href="https://whereabouts.earth/daily/" rel="nofollow noopener" target="_blank"><span class="invisible">https://</span><span class="">whereabouts.earth/daily/</span><span class="invisible"></span></a><br /><a class="mention hashtag" href="https://mastodon.social/tags/Whereabouts" rel="tag">#<span>Whereabouts</span></a></p>
-  - <a href="https://mastodon.social/@ryancheley/117869785001310450" target="_blank">2026-12-29</a>
   </blockquote>
 
 
